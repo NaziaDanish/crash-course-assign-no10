@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JS Assignment</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+h1 {
+  margin: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+label {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+input {
+  display: none;
+}
+
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s;
+  color: green;
+  margin-top: 10px;
+}
+
+input:checked + label + .answer {
+  max-height: 300px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>JS Questions Assignment</h1>
+
+
+<div class="card">
+<h3>1. JavaScript kya hoti hai?</h3>
+<input type="checkbox" id="q1"><label for="q1">Show Answer</label>
+<div class="answer">JavaScript ek programming language hai jo websites ko interactive banati hai.</div>
+</div>
+
+<div class="card">
+<h3>2. JavaScript ka use kaha hota hai?</h3>
+<input type="checkbox" id="q2"><label for="q2">Show Answer</label>
+<div class="answer">Websites, web apps aur backend mein use hoti hai.</div>
+</div>
+
+<div class="card">
+<h3>3. Browser JS ko kaise run karta hai?</h3>
+<input type="checkbox" id="q3"><label for="q3">Show Answer</label>
+<div class="answer">Browser ka JS engine code run karta hai.</div>
+</div>
+
+<div class="card">
+<h3>4. JS compiled hai ya interpreted?</h3>
+<input type="checkbox" id="q4"><label for="q4">Show Answer</label>
+<div class="answer">Interpreted language hai.</div>
+</div>
+
+<div class="card">
+<h3>5. Hello World program</h3>
+<input type="checkbox" id="q5"><label for="q5">Show Answer</label>
+<div class="answer">console.log("Hello World");</div>
+</div>
+
+<div class="card">
+<h3>6. Interpreter kya hota hai?</h3>
+<input type="checkbox" id="q6"><label for="q6">Show Answer</label>
+<div class="answer">Line by line code run karta hai.</div>
+</div>
+
+<div class="card">
+<h3>7. Compiler kya hota hai?</h3>
+<input type="checkbox" id="q7"><label for="q7">Show Answer</label>
+<div class="answer">Poora code ek saath convert karta hai.</div>
+</div>
+
+<div class="card">
+<h3>8. JS interpreter based kyun hai?</h3>
+<input type="checkbox" id="q8"><label for="q8">Show Answer</label>
+<div class="answer">Kyunkay yeh line by line run hoti hai.</div>
+</div>
+
+<div class="card">
+<h3>9. Interpreter vs Compiler</h3>
+<input type="checkbox" id="q9"><label for="q9">Show Answer</label>
+<div class="answer">Interpreter slow, compiler fast.</div>
+</div>
+
+<div class="card">
+<h3>10. Compiler language example</h3>
+<input type="checkbox" id="q10"><label for="q10">Show Answer</label>
+<div class="answer">C, C++</div>
+</div>
+
+
+<div class="card">
+<h3>11. Variable kya hota hai?</h3>
+<input type="checkbox" id="q11"><label for="q11">Show Answer</label>
+<div class="answer">Data store karne ka container.</div>
+</div>
+
+<div class="card">
+<h3>12. var let const difference?</h3>
+<input type="checkbox" id="q12"><label for="q12">Show Answer</label>
+<div class="answer">var old, let change hota hai, const change nahi hota.</div>
+</div>
+
+<div class="card">
+<h3>13. var scope?</h3>
+<input type="checkbox" id="q13"><label for="q13">Show Answer</label>
+<div class="answer">Function scope</div>
+</div>
+
+<div class="card">
+<h3>14. let scope?</h3>
+<input type="checkbox" id="q14"><label for="q14">Show Answer</label>
+<div class="answer">Block scope</div>
+</div>
+
+<div class="card">
+<h3>15. const kab use hota hai?</h3>
+<input type="checkbox" id="q15"><label for="q15">Show Answer</label>
+<div class="answer">Jab value change nahi karni ho</div>
+</div>
+
+<div class="card">
+<h3>16. const reassign?</h3>
+<input type="checkbox" id="q16"><label for="q16">Show Answer</label>
+<div class="answer">No</div>
+</div>
+
+<div class="card">
+<h3>17. var output?</h3>
+<input type="checkbox" id="q17"><label for="q17">Show Answer</label>
+<div class="answer">20</div>
+</div>
+
+<div class="card">
+<h3>18. let output?</h3>
+<input type="checkbox" id="q18"><label for="q18">Show Answer</label>
+<div class="answer">15</div>
+</div>
+
+<div class="card">
+<h3>19. const error?</h3>
+<input type="checkbox" id="q19"><label for="q19">Show Answer</label>
+<div class="answer">Reassign allowed nahi</div>
+</div>
+
+<div class="card">
+<h3>20. Data types kitne?</h3>
+<input type="checkbox" id="q20"><label for="q20">Show Answer</label>
+<div class="answer">2 types</div>
+</div>
+
+
+<div class="card">
+<h3>48. true && false?</h3>
+<input type="checkbox" id="q48"><label for="q48">Show Answer</label>
+<div class="answer">false</div>
+</div>
+
+<div class="card">
+<h3>49. x++ output?</h3>
+<input type="checkbox" id="q49"><label for="q49">Show Answer</label>
+<div class="answer">6</div>
+</div>
+
+<div class="card">
+<h3>50. ++y output?</h3>
+<input type="checkbox" id="q50"><label for="q50">Show Answer</label>
+<div class="answer">6</div>
+</div>
+
+</body>
+</html>
